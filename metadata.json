@@ -1,0 +1,6 @@
+{
+  "name": "AfricGolf",
+  "description": "Le média-portail du golf africain : récits éditoriaux, annuaire de parcours et coachs vérifiés, escapades et carnet joueur Mon Golf.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

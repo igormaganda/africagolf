@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette AfricGolf — Sunlit Fairway & Bento (contraste renforcé AA/AAA) */
+  --color-fairway-deep: #092817;
+  --color-putting-green: #165335;
+  --color-fairway-soft: #DCEBE1;
+  --color-warm-accent: #B33F0B;
+  --color-warm-accent-hover: #923107;
+  --color-gold-evening: #7C4803;
+  --color-gold-ink: #6A3F03;
+  --color-paper-canvas: #E7EEE6;
+  --color-card-white: #FFFFFF;
+  --color-hairline: #BCCAC0;
+  --color-ink-green: #0F1F16;
+  --color-muted-ink: #37473E;
+
+  /* Série sémantique contrastée réservée à la matrice 3x3 */
+  --color-matrix-solid: #165335;
+  --color-matrix-solid-bg: #DCEBE1;
+  --color-matrix-progress: #7C4803;
+  --color-matrix-progress-bg: #F9EDD3;
+  --color-matrix-focus: #992D1E;
+  --color-matrix-focus-bg: #F9E3DE;
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif-quote: "Libre Bodoni", Georgia, serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper-canvas);
+    color: var(--color-ink-green);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: clip;
+    font-feature-settings: "kern" 1, "liga" 1;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  h1, h2, h3 {
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  .font-serif-editorial {
+    font-family: var(--font-serif-quote);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-putting-green);
+    outline-offset: 2px;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #4B5B51;
+    opacity: 1;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bento-card {
+  background-color: #FFFFFF;
+  border: 1px solid #B8C7BC;
+  box-shadow: 0 3px 14px -4px rgba(9, 40, 23, 0.11);
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-serif-quote);
+  font-size: 3.4rem;
+  font-weight: 700;
+  float: left;
+  line-height: 0.85;
+  margin-right: 0.65rem;
+  margin-top: 0.2rem;
+  color: var(--color-fairway-deep);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header, footer, nav, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #092817 !important;
+  }
+  .print-surface {
+    box-shadow: none !important;
+    border: 1px solid #B8C7BC !important;
+    background: #FFFFFF !important;
+    padding: 1.5rem !important;
+  }
+}
+
+/* =========================================================
+   V2 EDITION — APPROCHE RUNWEEK (Largeur & rythme, couleurs AfricGolf)
+   ========================================================= */
+.v2-shell {
+  --v2-paper: #FFFFFF;
+  --v2-linen: #F2F6F3;
+  --v2-sheet: #FFFFFF;
+  --v2-ink: #092817;
+  --v2-ink-soft: #37473E;
+  --v2-muted: #55665C;
+  --v2-line: #DCE5DD;
+  --v2-line-strong: #092817;
+  --v2-accent: #165335;
+  --v2-accent-hover: #0F3D26;
+  --v2-accent-soft: #E5EFE8;
+  --v2-cta: #B33F0B;
+  --v2-cta-hover: #923107;
+  --v2-cta-soft: #F08A5B;
+
+  font-family: "Plus Jakarta Sans", "DM Sans", system-ui, -apple-system, sans-serif;
+  background-color: #FFFFFF;
+  color: var(--v2-ink);
+}
+
+.v2-shell h1,
+.v2-shell h2,
+.v2-shell h3,
+.v2-display {
+  font-family: "Plus Jakarta Sans", "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.v2-mono {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.v2-paper-grid {
+  background-color: #FFFFFF;
+  background-image: radial-gradient(#C8D5CB 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.v2-sheet {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE5DD;
+}
+
+.v2-container {
+  width: 100%;
+  max-width: 980px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .v2-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+.v2-shell :focus-visible {
+  outline: 2.5px solid #B33F0B;
+  outline-offset: 2px;
+}
+
+.v2-shell input::placeholder,
+.v2-shell textarea::placeholder {
+  color: #55665C;
+}
+
+/* Leaflet map polish (OpenStreetMap / CARTO Voyager) */
+.africgolf-leaflet-pin {
+  background: transparent !important;
+  border: none !important;
+}
+
+.leaflet-control-zoom {
+  border: 1px solid #DCE5DD !important;
+  border-radius: 14px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 14px -4px rgba(9, 40, 23, 0.16) !important;
+}
+
+.leaflet-control-zoom a {
+  color: #092817 !important;
+  background-color: #FFFFFF !important;
+  border-bottom-color: #E6ECE7 !important;
+  font-weight: 700 !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #F2F6F3 !important;
+}
+
