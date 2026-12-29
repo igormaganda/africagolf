@@ -189,7 +189,7 @@ const DICT: Record<AppLang, Translations> = {
       adFreeActive: 'Mode sans pub actif',
       premiumOffer: 'Offre Premium',
       gdprPrefs: 'Préférences RGPD',
-      copyright: '© 2026 AfricGolf — Édition bilingue FR / EN.',
+      copyright: '© 2026 AfricaGolf — Édition bilingue FR / EN.',
       indexNotice: 'Index estimé Mon carnet : calculé sur vos dernières cartes, non officiel.',
     },
     events: {
@@ -338,7 +338,7 @@ const DICT: Record<AppLang, Translations> = {
       adFreeActive: 'Ad-free mode active',
       premiumOffer: 'Premium plan',
       gdprPrefs: 'Privacy preferences',
-      copyright: '© 2026 AfricGolf — Bilingual FR / EN edition.',
+      copyright: '© 2026 AfricaGolf — Bilingual FR / EN edition.',
       indexNotice: 'Estimated My Golf index: computed from your recent rounds, unofficial.',
     },
     events: {

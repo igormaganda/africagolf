@@ -35,7 +35,7 @@ export function ArticleReaderModal({
   if (!article) return null;
 
   const handleShare = () => {
-    const shareText = `${article.title} — AfricGolf`;
+    const shareText = `${article.title} — AfricaGolf`;
     if (navigator.clipboard?.writeText) {
       navigator.clipboard.writeText(shareText).catch(() => {});
     }
@@ -166,7 +166,7 @@ export function ArticleReaderModal({
             </blockquote>
 
             <p className="text-sm text-[#37473E]">
-              Chaque jeudi matin dans la lettre AfricGolf : un récit de terrain, une fiche club
+              Chaque jeudi matin dans la lettre AfricaGolf : un récit de terrain, une fiche club
               vérifiée et les dates clés du week-end.
             </p>
           </div>

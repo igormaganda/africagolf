@@ -44,7 +44,7 @@ const FAQ_ITEMS_FR = [
   },
   {
     q: 'Quelles régions africaines sont couvertes par l’annuaire ?',
-    a: 'AfricGolf référence des parcours, académies, coachs et tournois en Afrique de l’Ouest, du Nord, Centrale, de l’Est, Australe et dans l’océan Indien.',
+    a: 'AfricaGolf référence des parcours, académies, coachs et tournois en Afrique de l’Ouest, du Nord, Centrale, de l’Est, Australe et dans l’océan Indien.',
   },
   {
     q: 'La plateforme convient-elle si je débute au golf ?',
@@ -75,7 +75,7 @@ const FAQ_ITEMS_EN = [
   },
   {
     q: 'Which African regions are covered?',
-    a: 'AfricGolf lists courses, academies, certified coaches and tournaments across West, North, Central, East, Southern Africa and the Indian Ocean.',
+    a: 'AfricaGolf lists courses, academies, certified coaches and tournaments across West, North, Central, East, Southern Africa and the Indian Ocean.',
   },
   {
     q: 'Is it suitable for beginners?',
@@ -99,7 +99,7 @@ const FAQ_ITEMS_EN = [
   },
 ];
 
-/** Radar SVG discret adapté aux couleurs AfricGolf */
+/** Radar SVG discret adapté aux couleurs AfricaGolf */
 function GolfRadarChart({ lang }: { lang: 'fr' | 'en' }) {
   const axes = lang === 'en'
     ? ['Driving', 'Irons', 'Short game', 'Putting', 'Course IQ', 'Fitness']
@@ -343,7 +343,7 @@ export function V2HomeView({
           onMouseEnter={() => setHeroPaused(true)}
           onMouseLeave={() => setHeroPaused(false)}
           aria-roledescription="carousel"
-          aria-label="Sélection à la une AfricGolf"
+          aria-label="Sélection à la une AfricaGolf"
         >
           {heroSlides.map((slide, i) => (
             <div
@@ -457,7 +457,7 @@ export function V2HomeView({
         <section className="rounded-[26px] sm:rounded-[30px] bg-gradient-to-br from-[#F2F6F3] to-[#E7EFE9] border border-[#DCE5DD] p-7 sm:p-10 md:p-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
           <div className="md:col-span-6 space-y-4">
             <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#55665C]">
-              {lang === 'en' ? 'NEW · AFRICGOLF 360' : 'NOUVEAU · AFRICGOLF 360'}
+              {lang === 'en' ? 'NEW · AFRICAGOLF 360' : 'NOUVEAU · AFRICAGOLF 360'}
             </p>
             <h2 className="text-[28px] sm:text-[34px] font-extrabold leading-[1.1] text-[#092817]">
               {lang === 'en' ? 'Your skills.' : 'Tes compétences.'}
@@ -722,7 +722,7 @@ export function V2HomeView({
             <div className="sm:col-span-4 flex items-center justify-between gap-2 sm:pb-0.5">
               <p className="text-[11px] text-[#55665C]">
                 <span className="block font-bold uppercase text-[#092817]">
-                  {lang === 'en' ? 'Selection' : 'La sélection AfricGolf'}
+                  {lang === 'en' ? 'Selection' : 'La sélection AfricaGolf'}
                 </span>
                 <span className="v2-mono">{filteredEvents.length} / {events.length}</span>
               </p>
@@ -974,7 +974,7 @@ export function V2HomeView({
         <section>
           <div className="mb-7">
             <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#B33F0B]">
-              {lang === 'en' ? 'THE AFRICGOLF SHOP' : 'LA BOUTIQUE AFRICGOLF'}
+              {lang === 'en' ? 'THE AFRICAGOLF SHOP' : 'LA BOUTIQUE AFRICAGOLF'}
             </p>
             <h2 className="text-[28px] sm:text-[36px] font-extrabold leading-[1.08] text-[#092817] mt-2">
               {lang === 'en' ? 'Pick your gear. Keep a trace.' : 'Prends date. Garde une trace.'}

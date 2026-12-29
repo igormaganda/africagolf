@@ -91,11 +91,11 @@ function buildIcsDocument(params: {
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//AfricGolf//Mon Carnet & Agenda//FR',
+    'PRODID:-//AfricaGolf//Mon Carnet & Agenda//FR',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',
-    `UID:${params.uid}@africgolf.app`,
+    `UID:${params.uid}@africagolf.app`,
     `DTSTAMP:${toIcsDateTime(new Date())}`,
     `DTSTART:${toIcsDateTime(params.start)}`,
     `DTEND:${toIcsDateTime(end)}`,
@@ -134,13 +134,13 @@ export function exportTournamentToIcs(event: TournamentEntry): void {
   const start = resolveEventDate(event);
   const content = buildIcsDocument({
     uid: `event-${event.id}`,
-    title: `${event.name} — AfricGolf`,
+    title: `${event.name} — AfricaGolf`,
     description: `${event.format} · ${event.category} · ${event.priceLabel}\n${event.description}`,
     location: `${event.club}, ${event.city}, ${event.country}`,
     start,
     durationMinutes: 240,
   });
-  downloadIcsFile(`africgolf-${slugify(event.name)}.ics`, content);
+  downloadIcsFile(`africagolf-${slugify(event.name)}.ics`, content);
 }
 
 const DAY_INDEX_FROM_MONDAY: Record<DayCode, number> = {

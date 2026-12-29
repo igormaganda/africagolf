@@ -271,7 +271,7 @@ export function EventsView({
       image: IMAGES.moroccoClub,
       description:
         pubDesc.trim() ||
-        'Événement publié par le club via l’espace organisateur AfricGolf.',
+        'Événement publié par le club via l’espace organisateur AfricaGolf.',
       officialBadge: true,
       sponsored: pubBoost === 'une',
       openRegistration: true,

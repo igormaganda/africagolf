@@ -54,7 +54,7 @@ const PLAN_OPTIONS: {
     priceEur: '180 €',
     priceFcfa: '115 000 FCFA',
     period: '/ mois',
-    tagline: 'Visibilité éditoriale complète sur AfricGolf.',
+    tagline: 'Visibilité éditoriale complète sur AfricaGolf.',
     features: [
       'Tout Club Partenaire inclus',
       '1 article publi-rédactionnel signé chaque trimestre',
@@ -180,7 +180,7 @@ export function AddClubView({ onAddClub, onOpenClub }: AddClubViewProps) {
       image: coverUrl,
       imageAlt: `Parcours ${name.trim()} à ${city.trim()}`,
       detailImage: extraMedia.find((m) => m.type === 'photo')?.url || IMAGES.womenGolfers,
-      detailCaption: `Ajouté via l’espace propriétaires AfricGolf (${city.trim()}).`,
+      detailCaption: `Ajouté via l’espace propriétaires AfricaGolf (${city.trim()}).`,
       gallery: [
         {
           id: `cov-${Date.now()}`,
@@ -197,7 +197,7 @@ export function AddClubView({ onAddClub, onOpenClub }: AddClubViewProps) {
         `Un parcours accueillant à ${city.trim()}, prêt à recevoir les joueurs locaux et voyageurs.`,
       history:
         tagline.trim() ||
-        `${name.trim()} rejoint l’annuaire AfricGolf pour partager ses départs, ses services sur place et son actualité auprès des golfeurs francophones.`,
+        `${name.trim()} rejoint l’annuaire AfricaGolf pour partager ses départs, ses services sur place et son actualité auprès des golfeurs francophones.`,
       atmosphere: 'Accueil club, réservations directes et services complémentaires.',
       accessNote: `${city.trim()}, ${country.trim()}. Contactez directement le club pour confirmer votre créneau.`,
       bookingUrl: '#',
@@ -631,7 +631,7 @@ export function AddClubView({ onAddClub, onOpenClub }: AddClubViewProps) {
                   />
                   <div>
                     <p className="text-sm font-bold text-[#092817]">
-                      Ajouter un article publi-rédactionnel sur AfricGolf
+                      Ajouter un article publi-rédactionnel sur AfricaGolf
                     </p>
                     <p className="text-xs text-[#37473E] leading-relaxed mt-0.5">
                       Reportage photo & texte clairement étiqueté « Contenu partenaire », relayé

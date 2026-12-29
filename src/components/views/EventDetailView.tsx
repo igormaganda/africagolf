@@ -63,7 +63,7 @@ export function EventDetailView({
   const lowSpots = event.spotsLeft > 0 && event.spotsLeft <= 10;
 
   const handleShare = () => {
-    const shareText = `${event.name} (${event.dateLabel}, ${event.club}) — AfricGolf`;
+    const shareText = `${event.name} (${event.dateLabel}, ${event.club}) — AfricaGolf`;
     if (navigator.clipboard?.writeText) {
       navigator.clipboard.writeText(shareText).catch(() => {});
     }

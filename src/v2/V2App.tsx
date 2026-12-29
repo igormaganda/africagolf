@@ -19,6 +19,8 @@ import { V2EventsView } from './views/V2EventsView';
 import { V2CarnetView } from './views/V2CarnetView';
 import { V2ShopView } from './views/V2ShopView';
 import { V2ProPortalView } from './views/V2ProPortalView';
+import { V2CarnetAuthGate } from './components/V2CarnetAuthGate';
+import { PlayerSession, loadPlayerSession, savePlayerSession } from './auth/localSession';
 import { ClubDetailView } from '../components/views/ClubDetailView';
 import { EventDetailView } from '../components/views/EventDetailView';
 import { AddClubView } from '../components/views/AddClubView';
@@ -87,6 +89,19 @@ export function V2App({
   const [selectedClub, setSelectedClub] = useState<ClubEntry | null>(null);
   const [clubOrigin, setClubOrigin] = useState<'annuaire' | 'clubs'>('clubs');
   const [selectedEvent, setSelectedEvent] = useState<TournamentEntry | null>(null);
+  const [playerSession, setPlayerSession] = useState<PlayerSession | null>(loadPlayerSession);
+
+  const handleAuthenticated = (session: PlayerSession) => {
+    setPlayerSession(session);
+    onSelectPersona(session.personaId);
+    showToast(`Bienvenue ${session.name.split(' ')[0]} !`);
+  };
+
+  const handleSignOut = () => {
+    savePlayerSession(null);
+    setPlayerSession(null);
+    showToast('Vous êtes déconnecté de Mon carnet');
+  };
 
   const [weeklySessions, setWeeklySessions] = useState<WeeklySession[]>(() => {
     try {
@@ -250,6 +265,7 @@ export function V2App({
         activeView={activeView}
         onNavigate={navigate}
         onSwitchToV1={onSwitchToV1}
+        isAuthenticated={Boolean(playerSession)}
       />
 
       <main className="flex-1">
@@ -354,24 +370,33 @@ export function V2App({
             />
           ))}
 
-        {activeView === 'mon-golf' && (
-          <V2CarnetView
-            profiles={profiles}
-            activePersonaId={activePersonaId}
-            onSelectPersona={onSelectPersona}
-            onUpdateProfile={onUpdateProfile}
-            weeklySessions={weeklySessions}
-            onAddSession={handleAddSession}
-            onToggleSessionDone={handleToggleSessionDone}
-            onDeleteSession={handleDeleteSession}
-            fieldNotes={fieldNotes}
-            onAddNote={handleAddNote}
-            onDeleteNote={handleDeleteNote}
-            gamification={gamification}
-            onToggleChallenge={handleToggleChallenge}
-            onNotify={showToast}
-          />
-        )}
+        {activeView === 'mon-golf' &&
+          (playerSession ? (
+            <V2CarnetView
+              session={playerSession}
+              onSignOut={handleSignOut}
+              profiles={profiles}
+              activePersonaId={activePersonaId}
+              onSelectPersona={onSelectPersona}
+              onUpdateProfile={onUpdateProfile}
+              weeklySessions={weeklySessions}
+              onAddSession={handleAddSession}
+              onToggleSessionDone={handleToggleSessionDone}
+              onDeleteSession={handleDeleteSession}
+              fieldNotes={fieldNotes}
+              onAddNote={handleAddNote}
+              onDeleteNote={handleDeleteNote}
+              gamification={gamification}
+              onToggleChallenge={handleToggleChallenge}
+              onNotify={showToast}
+            />
+          ) : (
+            <V2CarnetAuthGate
+              profiles={profiles}
+              onAuthenticated={handleAuthenticated}
+              onOpenRgpd={onOpenRgpd}
+            />
+          ))}
 
         {activeView === 'golfshop' && <V2ShopView />}
 

@@ -23,7 +23,7 @@ export function V2Footer({ onNavigate, onSwitchToV1, onOpenRgpd }: V2FooterProps
               type="button"
               onClick={() => onNavigate('media')}
               className="inline-flex items-center bg-white rounded-lg px-3.5 py-2 cursor-pointer"
-              aria-label="AfricGolf"
+              aria-label="AfricaGolf"
             >
               <AfricGolfLogo compact />
             </button>
@@ -222,7 +222,7 @@ export function V2Footer({ onNavigate, onSwitchToV1, onOpenRgpd }: V2FooterProps
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[12px] text-[#9EB5A7]">
-          <p>© 2026 AfricGolf — {lang === 'en' ? 'Progressing together.' : 'Progresser ensemble.'}</p>
+          <p>© 2026 AfricaGolf — {lang === 'en' ? 'Progressing together.' : 'Progresser ensemble.'}</p>
           <button
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}

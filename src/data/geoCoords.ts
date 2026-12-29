@@ -1,4 +1,4 @@
-/** Coordonnées GPS réelles des parcours, boutiques et coachs d'AfricGolf */
+/** Coordonnées GPS réelles des parcours, boutiques et coachs d'AfricaGolf */
 export interface LatLng {
   lat: number;
   lng: number;

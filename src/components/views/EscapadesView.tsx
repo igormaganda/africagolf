@@ -53,7 +53,7 @@ export function EscapadesView() {
     <div className="bg-[#E7EEE6] pb-16">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8">
         <section className="rounded-[28px] bg-gradient-to-br from-[#D4E7E0] via-[#E9F2EE] to-white border border-[#B0C6BA] p-6 sm:p-10 mb-8">
-          <p className="text-xs font-semibold text-[#165335] mb-2">Escapades AfricGolf</p>
+          <p className="text-xs font-semibold text-[#165335] mb-2">Escapades AfricaGolf</p>
           <h1 className="text-3xl sm:text-[42px] font-extrabold text-[#092817] leading-[1.1] max-w-2xl">
             Cinq destinations, des prix annoncés dès la première ligne
           </h1>

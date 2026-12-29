@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Palette AfricGolf — Sunlit Fairway & Bento (contraste renforcé AA/AAA) */
+  /* Palette AfricaGolf — Sunlit Fairway & Bento (contraste renforcé AA/AAA) */
   --color-fairway-deep: #092817;
   --color-putting-green: #165335;
   --color-fairway-soft: #DCEBE1;
@@ -120,7 +120,7 @@
 }
 
 /* =========================================================
-   V2 EDITION — APPROCHE RUNWEEK (Largeur & rythme, couleurs AfricGolf)
+   V2 EDITION — APPROCHE RUNWEEK (Largeur & rythme, couleurs AfricaGolf)
    ========================================================= */
 .v2-shell {
   --v2-paper: #FFFFFF;

@@ -19,8 +19,8 @@ export default defineConfig(() => {
         },
         manifest: {
           id: '/',
-          name: 'AfricGolf — Le média-portail du golf africain',
-          short_name: 'AfricGolf',
+          name: 'AfricaGolf — Le média-portail du golf africain',
+          short_name: 'AfricaGolf',
           description:
             'Média éditorial, annuaire cartographié, coachs certifiés, agenda et Mon carnet pour progresser partout en Afrique.',
           lang: 'fr',

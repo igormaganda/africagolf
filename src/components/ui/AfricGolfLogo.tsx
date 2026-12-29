@@ -63,7 +63,7 @@ export function AfricGolfLogo({ compact = false, inverted = false }: AfricGolfLo
             inverted ? 'text-white' : 'text-[#092817]'
           }`}
         >
-          Afric
+          Africa
         </span>
         <span
           className={`${compact ? 'text-[17px]' : 'text-[22px]'} font-extrabold ${

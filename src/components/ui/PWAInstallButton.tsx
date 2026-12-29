@@ -52,7 +52,7 @@ export function PWAInstallButton({ variant = 'footer' }: PWAInstallButtonProps) 
           >
             <div className="flex items-start justify-between gap-2">
               <h2 className="text-[18px] font-extrabold">
-                {lang === 'en' ? 'Install AfricGolf' : 'Installer AfricGolf sur votre mobile'}
+                {lang === 'en' ? 'Install AfricaGolf' : 'Installer AfricaGolf sur votre mobile'}
               </h2>
               <button
                 type="button"
@@ -66,10 +66,10 @@ export function PWAInstallButton({ variant = 'footer' }: PWAInstallButtonProps) 
             <p className="text-[13px] text-[#37473E] leading-relaxed">
               {isIOS
                 ? lang === 'en'
-                  ? 'In Safari, tap Share then choose “Add to Home Screen” to open AfricGolf full-screen and keep your logbook offline.'
-                  : 'Dans Safari, appuyez sur Partager puis choisissez « Sur l’écran d’accueil » pour ouvrir AfricGolf en plein écran et accéder à Mon carnet hors connexion.'
+                  ? 'In Safari, tap Share then choose “Add to Home Screen” to open AfricaGolf full-screen and keep your logbook offline.'
+                  : 'Dans Safari, appuyez sur Partager puis choisissez « Sur l’écran d’accueil » pour ouvrir AfricaGolf en plein écran et accéder à Mon carnet hors connexion.'
                 : lang === 'en'
-                ? 'Open your browser menu and select “Install app” or “Add to Home screen” to keep AfricGolf on your device.'
+                ? 'Open your browser menu and select “Install app” or “Add to Home screen” to keep AfricaGolf on your device.'
                 : 'Ouvrez le menu de votre navigateur et choisissez « Installer l’application » ou « Ajouter à l’écran d’accueil ».'}
             </p>
             <div className="flex items-center gap-2 rounded-2xl bg-[#F2F6F3] border border-[#DCE5DD] p-3 text-[12px] font-semibold text-[#165335]">

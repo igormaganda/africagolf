@@ -70,7 +70,7 @@ export function NewsView({
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
             <div className="max-w-2xl">
               <p className="text-xs font-extrabold text-[#165335] uppercase tracking-wider mb-1.5">
-                {lang === 'en' ? 'AfricGolf Newsroom' : 'Rédaction AfricGolf'}
+                {lang === 'en' ? 'AfricaGolf Newsroom' : 'Rédaction AfricaGolf'}
               </p>
               <h1 className="text-3xl sm:text-[40px] font-extrabold text-[#092817] leading-[1.08]">
                 {lang === 'en'

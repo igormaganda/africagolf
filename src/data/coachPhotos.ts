@@ -1,6 +1,6 @@
 import { IMAGES } from './africgolfData';
 
-/** Portraits éditoriaux des coachs certifiés AfricGolf */
+/** Portraits éditoriaux des coachs certifiés AfricaGolf */
 export const COACH_PHOTOS: Record<string, string> = {
   'moussa-diagne': '/src/assets/images/coach_moussa_dakar_1798472541486.jpg',
   'kouadio-yao': '/src/assets/images/coach_kouadio_abidjan_1798472540973.jpg',

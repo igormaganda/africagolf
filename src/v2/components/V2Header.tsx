@@ -1,4 +1,4 @@
-import { BookOpen, Calendar, MapPin, Newspaper, ShoppingBag } from 'lucide-react';
+import { BookOpen, Calendar, Lock, MapPin, Newspaper, ShoppingBag } from 'lucide-react';
 import { AppView } from '../../types';
 import { useLanguage } from '../../i18n';
 import { AfricGolfLogo } from '../../components/ui/AfricGolfLogo';
@@ -7,9 +7,15 @@ interface V2HeaderProps {
   activeView: AppView;
   onNavigate: (view: AppView) => void;
   onSwitchToV1: () => void;
+  isAuthenticated?: boolean;
 }
 
-export function V2Header({ activeView, onNavigate, onSwitchToV1 }: V2HeaderProps) {
+export function V2Header({
+  activeView,
+  onNavigate,
+  onSwitchToV1,
+  isAuthenticated = false,
+}: V2HeaderProps) {
   const { lang, setLang, t } = useLanguage();
 
   const navItems: { id: AppView; label: string }[] = [
@@ -39,7 +45,7 @@ export function V2Header({ activeView, onNavigate, onSwitchToV1 }: V2HeaderProps
             type="button"
             onClick={() => onNavigate('media')}
             className="whitespace-nowrap shrink-0 cursor-pointer hover:opacity-90 transition-opacity"
-            aria-label={`AfricGolf — ${t.nav.home}`}
+            aria-label={`AfricaGolf — ${t.nav.home}`}
           >
             <AfricGolfLogo compact />
           </button>
@@ -57,11 +63,14 @@ export function V2Header({ activeView, onNavigate, onSwitchToV1 }: V2HeaderProps
                   type="button"
                   onClick={() => onNavigate(item.id)}
                   aria-current={active ? 'page' : undefined}
-                  className={`relative py-1 whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+                  className={`relative py-1 whitespace-nowrap shrink-0 cursor-pointer transition-colors inline-flex items-center gap-1 ${
                     active ? 'text-[#092817] font-bold' : 'text-[#37473E] hover:text-[#092817]'
                   }`}
                 >
-                  {item.label}
+                  {item.id === 'mon-golf' && !isAuthenticated && (
+                    <Lock className="h-3 w-3 text-[#B33F0B]" aria-hidden="true" />
+                  )}
+                  <span>{item.label}</span>
                   <span
                     className={`absolute left-0 right-0 -bottom-[2px] h-[2px] rounded-full bg-[#B33F0B] transition-opacity ${
                       active ? 'opacity-100' : 'opacity-0'
@@ -116,13 +125,16 @@ export function V2Header({ activeView, onNavigate, onSwitchToV1 }: V2HeaderProps
                 key={item.id}
                 type="button"
                 onClick={() => onNavigate(item.id)}
-                className={`min-h-[28px] px-3 rounded-full text-[11px] font-semibold whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+                className={`min-h-[28px] px-3 rounded-full text-[11px] font-semibold whitespace-nowrap shrink-0 cursor-pointer transition-colors inline-flex items-center gap-1 ${
                   active
                     ? 'bg-[#092817] text-white'
                     : 'bg-white border border-[#DCE5DD] text-[#092817]'
                 }`}
               >
-                {item.label}
+                {item.id === 'mon-golf' && !isAuthenticated && (
+                  <Lock className="h-2.5 w-2.5 text-[#B33F0B]" aria-hidden="true" />
+                )}
+                <span>{item.label}</span>
               </button>
             );
           })}

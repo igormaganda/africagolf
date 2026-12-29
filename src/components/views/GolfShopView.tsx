@@ -220,7 +220,7 @@ export function GolfShopView() {
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div className="max-w-2xl">
               <p className="text-xs font-extrabold text-[#F5C5A3] uppercase tracking-wider mb-2">
-                {lang === 'en' ? 'AfricGolf Store' : 'Boutique officielle AfricGolf'}
+                {lang === 'en' ? 'AfricaGolf Store' : 'Boutique officielle AfricaGolf'}
               </p>
               <h1 className="text-3xl sm:text-[42px] font-extrabold leading-[1.08]">
                 GolfShop — {lang === 'en' ? 'Curated gear for African play' : 'L’équipement pensé pour vos parcours'}

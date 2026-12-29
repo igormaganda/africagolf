@@ -34,11 +34,11 @@ export function Header({ activeView, onNavigate, onSwitchToV2 }: HeaderProps) {
     <>
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md text-[#0F1F16] border-b border-[#BCCAC0] no-print">
         <div className="mx-auto max-w-[1280px] h-14 md:h-[74px] px-3 sm:px-5 lg:px-8 flex items-center justify-between gap-2 lg:gap-5">
-          {/* Zone 1 : Logo moderne AfricGolf (retour Accueil) */}
+          {/* Zone 1 : Logo moderne AfricaGolf (retour Accueil) */}
           <button
             type="button"
             onClick={() => onNavigate('media')}
-            aria-label={`AfricGolf — ${t.nav.home}`}
+            aria-label={`AfricaGolf — ${t.nav.home}`}
             className="whitespace-nowrap shrink-0 cursor-pointer hover:opacity-90 transition-opacity"
           >
             <span className="hidden sm:inline-flex">

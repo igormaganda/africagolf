@@ -265,7 +265,7 @@ export function MonGolfView({
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `africgolf-carnet-${profile.id}.json`;
+    a.download = `africagolf-carnet-${profile.id}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -391,7 +391,7 @@ export function MonGolfView({
 
     ctx.fillStyle = '#FFFFFF';
     ctx.font = 'bold 30px system-ui, sans-serif';
-    ctx.fillText('AfricGolf — Carte de distances', 44, 50);
+    ctx.fillText('AfricaGolf — Carte de distances', 44, 50);
 
     ctx.fillStyle = '#DCEBE1';
     ctx.font = '15px system-ui, sans-serif';
@@ -434,13 +434,13 @@ export function MonGolfView({
     });
 
     const link = document.createElement('a');
-    link.download = `africgolf-distances-${profile.id}.png`;
+    link.download = `africagolf-distances-${profile.id}.png`;
     link.href = canvas.toDataURL('image/png');
     link.click();
   };
 
   const handleCopyBilan = () => {
-    const text = `Mon bilan 90 jours AfricGolf (${profile.firstName}) : index estimé ${profile.estimatedIndex
+    const text = `Mon bilan 90 jours AfricaGolf (${profile.firstName}) : index estimé ${profile.estimatedIndex
       .toFixed(1)
       .replace('.', ',')} (${profile.indexTrend}, non officiel) · ${profile.fairwayRate} % fairways · ${profile.puttsPerRound
       .toFixed(1)

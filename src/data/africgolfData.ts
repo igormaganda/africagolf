@@ -37,7 +37,7 @@ export const GLOSSARY: Record<string, GlossaryEntry> = {
   },
   indexEstime: {
     term: 'Index estimé',
-    shortDef: 'Projection calculée à partir de vos dernières cartes saisies sur AfricGolf.',
+    shortDef: 'Projection calculée à partir de vos dernières cartes saisies sur AfricaGolf.',
     fieldTip: 'Cet indicateur est non officiel : seul l’index fédéral de votre club fait foi en compétition.',
   },
   greenFee: {
@@ -239,7 +239,7 @@ export const ARTICLES: Article[] = [
         glossaryKey: 'par',
       },
       {
-        text: 'Préserver ce patrimoine visuel, photographié en lumière naturelle plutôt que retouché à l’excès, fait partie de l’âme éditoriale d’AfricGolf.',
+        text: 'Préserver ce patrimoine visuel, photographié en lumière naturelle plutôt que retouché à l’excès, fait partie de l’âme éditoriale d’AfricaGolf.',
       },
     ],
   },
@@ -327,7 +327,7 @@ export const CLUBS: ClubEntry[] = [
       'Dessiné dans les années 1970 et entretenu avec soin, l’Ivoire Golf Club réunit joueurs d’affaires, familles et jeunes espoirs formés à l’académie. Sa terre ocre et ses grands manguiers lui donnent une signature immédiatement reconnaissable.',
     atmosphere: 'Accueillant, vivant dès 6 h 30, très belle terrasse pour débriefer sa carte autour d’un jus de bissap frais.',
     accessNote: 'À 20 minutes du Plateau (Cocody Riviera Golf). Voiturette et caddies disponibles sur place.',
-    bookingUrl: 'https://africgolf.exemple/reserver/ivoire-golf-club',
+    bookingUrl: 'https://africagolf.exemple/reserver/ivoire-golf-club',
     phone: '+225 27 22 43 00 12',
     bestSeason: 'Novembre à avril (saison sèche)',
     specs: {
@@ -417,7 +417,7 @@ export const CLUBS: ClubEntry[] = [
       'Inauguré en 1971 à l’initiative du roi Hassan II, le site accueille régulièrement des épreuves internationales tout en préservant une vraie douceur de jeu pour les golfeurs visiteurs.',
     atmosphere: 'Élégance sobre, grands espaces, caddies expérimentés et calme rare à proximité immédiate de la capitale.',
     accessNote: 'À 20 minutes du centre de Rabat et 1 h 10 de Casablanca par autoroute.',
-    bookingUrl: 'https://africgolf.exemple/reserver/dar-es-salam',
+    bookingUrl: 'https://africagolf.exemple/reserver/dar-es-salam',
     phone: '+212 537 75 56 36',
     bestSeason: 'Octobre à mai',
     specs: {
@@ -480,7 +480,7 @@ export const CLUBS: ClubEntry[] = [
       'Repère incontournable des golfeurs dakarois, le tracé marie brise océane, acacias et greens rapides où le petit jeu prend tout son sens.',
     atmosphere: 'Direct, fraternel, parfait pour une reprise ou une première carte accompagnée.',
     accessNote: 'Presqu’île des Almadies, à 35 minutes du centre selon la circulation.',
-    bookingUrl: 'https://africgolf.exemple/reserver/dakar-almadies',
+    bookingUrl: 'https://africagolf.exemple/reserver/dakar-almadies',
     phone: '+221 33 820 04 18',
     bestSeason: 'Novembre à juin',
     specs: {
@@ -570,7 +570,7 @@ export const CLUBS: ClubEntry[] = [
       'Conçu par Bernhard Langer et ouvert en 2003, le parcours serpente entre mangrove, palmiers et vues dégagées sur les reliefs de la côte Est.',
     atmosphere: 'Sérénité totale, service discret et très belle lumière après 15 heures.',
     accessNote: 'Navette bateau incluse depuis le débarcadère de Pointe Maurice (10 min de traversée).',
-    bookingUrl: 'https://africgolf.exemple/reserver/ile-aux-cerfs',
+    bookingUrl: 'https://africagolf.exemple/reserver/ile-aux-cerfs',
     phone: '+230 402 77 20',
     bestSeason: 'Avril à novembre',
     specs: {
@@ -623,7 +623,7 @@ export const CLUBS: ClubEntry[] = [
       'Imaginé par Gary Player en lisière de réserve naturelle, ce tracé de référence mêle exigence sportive et respect absolu des paysages sud-africains.',
     atmosphere: 'Contemplatif, exclusif mais profondément ancré dans la nature.',
     accessNote: 'À 1 heure de l’aéroport de Nelspruit (Kruger Mpumalanga). Accès sur invitation ou séjour partenaire.',
-    bookingUrl: 'https://africgolf.exemple/reserver/leopard-creek',
+    bookingUrl: 'https://africagolf.exemple/reserver/leopard-creek',
     phone: '+27 13 791 2000',
     bestSeason: 'Mai à septembre',
     specs: {
@@ -675,7 +675,7 @@ export const CLUBS: ClubEntry[] = [
       'Fondé en 1913 au bord de la forêt de Karura, Muthaiga figure parmi les clubs historiques d’Afrique de l’Est et accueille régulièrement le Kenya Open.',
     atmosphere: 'Historique sans froideur, club-house chaleureux et excellente école de caddies.',
     accessNote: 'À 15 minutes du quartier de Westlands, Nairobi.',
-    bookingUrl: 'https://africgolf.exemple/reserver/muthaiga',
+    bookingUrl: 'https://africagolf.exemple/reserver/muthaiga',
     phone: '+254 20 374 4458',
     bestSeason: 'Janvier à mars & juillet à octobre',
     specs: {
@@ -737,7 +737,7 @@ export const CLUBS: ClubEntry[] = [
       'Pensé pour les golfeurs d’Abidjan et les voyageurs en transit qui souhaitent jouer léger sans transiger sur un bon matériel.',
     atmosphere: 'Pédagogue, transparent sur les prix, jamais pousse-à-l’achat.',
     accessNote: 'Riviera Golf, à 5 minutes de l’entrée principale du club.',
-    bookingUrl: 'https://africgolf.exemple/boutique/atelier-fairway',
+    bookingUrl: 'https://africagolf.exemple/boutique/atelier-fairway',
     phone: '+225 07 08 42 19 88',
     bestSeason: 'Ouvert toute l’année (7 j/7)',
     specs: {
@@ -773,7 +773,7 @@ export const CLUBS: ClubEntry[] = [
       'Symbole de convivialité et d’ingéniosité locale, le golf de Nouakchott rassemble diplomates, locaux et voyageurs curieux d’une partie inoubliable hors des sentiers battus.',
     atmosphere: 'Aventure conviviale, lumière de fin de journée exceptionnelle.',
     accessNote: 'À 15 minutes du centre de Nouakchott, recommandé en matinée.',
-    bookingUrl: 'https://africgolf.exemple/reserver/nouakchott',
+    bookingUrl: 'https://africagolf.exemple/reserver/nouakchott',
     phone: '+222 45 25 18 09',
     bestSeason: 'Novembre à mars',
     specs: {
@@ -1100,7 +1100,7 @@ export const TOURNAMENTS: TournamentEntry[] = [
       'Trois journées de golf et de rencontres dans les 440 hectares de chênes-lièges de Dar Es Salam. Chaque équipe associe trois amateurs et un pro enseignant francophone sur deux tracés complémentaires (Rouge & Bleu), avec soirée d’ouverture et transferts hôtel-golf en option.',
     registrationDeadline: '5 février 2027',
     organizerName: 'Cercle Golf & Diaspora Rabat',
-    organizerEmail: 'oliviers@africgolf.exemple',
+    organizerEmail: 'oliviers@africagolf.exemple',
     organizerPhone: '+212 537 75 56 36',
     dressCode: 'Tenue de club exigée (polo rentré, pantalons ou bermudas habillés).',
     officialBadge: true,
@@ -1250,7 +1250,7 @@ export const TOURNAMENTS: TournamentEntry[] = [
       'Deux jours dédiés aux jeunes espoirs des écoles de golf de Dakar, Abidjan, Accra, Lomé et Cotonou. Au programme : compétitions adaptées par âge, ateliers de règles et étiquette, et parrainage par les pros locaux.',
     registrationDeadline: '14 mars 2027',
     organizerName: 'Réseau Écoles de Golf — Afrique de l’Ouest',
-    organizerEmail: 'jeunes@africgolf.exemple',
+    organizerEmail: 'jeunes@africagolf.exemple',
     organizerPhone: '+221 33 820 04 18',
     dressCode: 'Tenue de l’école de golf ou polo uni, casquette recommandée.',
     officialBadge: true,
